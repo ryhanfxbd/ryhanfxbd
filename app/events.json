@@ -130,6 +130,24 @@
       "teamB": "Chelsea"
     },
     {
+      "channel": "WeatherSpy (India)",
+      "channels": [
+        "WeatherSpy (India)",
+        "Vision (India)",
+        "Nickelodeon (India)",
+        "NDTV India",
+        "Music India"
+      ],
+      "flagA": "🇳🇿",
+      "flagB": "🇮🇳",
+      "id": "new-zealand-india-2026-11-27",
+      "league": "New Zealand vs India",
+      "sport": "Cricket",
+      "startUtc": "2026-11-27T22:00:00Z",
+      "teamA": "New Zealand",
+      "teamB": "India"
+    },
+    {
       "channel": "",
       "channels": [],
       "flagA": "https://r2.thesportsdb.com/images/media/team/badge/stvvwp1473538082.png",
@@ -1736,5 +1754,5 @@
     }
   ],
   "generator": "BDlivetv Events Bot",
-  "updatedAt": "2026-11-28T15:01:29Z"
+  "updatedAt": "2026-11-28T23:21:05Z"
 }
