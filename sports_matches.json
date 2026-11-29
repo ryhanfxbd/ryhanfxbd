@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-11-29T02:51:29Z",
+  "updatedAt": "2026-11-29T11:17:39Z",
   "count": 40,
   "matches": [
     {
@@ -28,20 +28,20 @@
       "awayTeam": "ACF Fiorentina"
     },
     {
-      "id": 560656,
-      "status": "TIMED",
-      "competition": "Premier League",
-      "startTime": "2026-11-29T12:00:00Z",
-      "homeTeam": "Everton FC",
-      "awayTeam": "Liverpool FC"
-    },
-    {
       "id": 561976,
       "status": "SCHEDULED",
       "competition": "Championship",
       "startTime": "2026-11-29T12:00:00Z",
       "homeTeam": "Swansea City AFC",
       "awayTeam": "Cardiff City FC"
+    },
+    {
+      "id": 560656,
+      "status": "TIMED",
+      "competition": "Premier League",
+      "startTime": "2026-11-29T12:00:00Z",
+      "homeTeam": "Everton FC",
+      "awayTeam": "Liverpool FC"
     },
     {
       "id": 564761,
@@ -52,20 +52,20 @@
       "awayTeam": "CA Osasuna"
     },
     {
-      "id": 558824,
-      "status": "TIMED",
-      "competition": "Eredivisie",
-      "startTime": "2026-11-29T13:30:00Z",
-      "homeTeam": "Feyenoord Rotterdam",
-      "awayTeam": "AFC Ajax"
-    },
-    {
       "id": 558821,
       "status": "TIMED",
       "competition": "Eredivisie",
       "startTime": "2026-11-29T13:30:00Z",
       "homeTeam": "Fortuna Sittard",
       "awayTeam": "SC Heerenveen"
+    },
+    {
+      "id": 558824,
+      "status": "TIMED",
+      "competition": "Eredivisie",
+      "startTime": "2026-11-29T13:30:00Z",
+      "homeTeam": "Feyenoord Rotterdam",
+      "awayTeam": "AFC Ajax"
     },
     {
       "id": 559619,
@@ -84,20 +84,12 @@
       "awayTeam": "SSC Napoli"
     },
     {
-      "id": 560661,
+      "id": 560657,
       "status": "TIMED",
       "competition": "Premier League",
       "startTime": "2026-11-29T14:05:00Z",
-      "homeTeam": "Crystal Palace FC",
-      "awayTeam": "Hull City AFC"
-    },
-    {
-      "id": 560659,
-      "status": "TIMED",
-      "competition": "Premier League",
-      "startTime": "2026-11-29T14:05:00Z",
-      "homeTeam": "Brighton & Hove Albion FC",
-      "awayTeam": "Newcastle United FC"
+      "homeTeam": "Fulham FC",
+      "awayTeam": "AFC Bournemouth"
     },
     {
       "id": 560660,
@@ -108,12 +100,20 @@
       "awayTeam": "Tottenham Hotspur FC"
     },
     {
-      "id": 560657,
+      "id": 560659,
       "status": "TIMED",
       "competition": "Premier League",
       "startTime": "2026-11-29T14:05:00Z",
-      "homeTeam": "Fulham FC",
-      "awayTeam": "AFC Bournemouth"
+      "homeTeam": "Brighton & Hove Albion FC",
+      "awayTeam": "Newcastle United FC"
+    },
+    {
+      "id": 560661,
+      "status": "TIMED",
+      "competition": "Premier League",
+      "startTime": "2026-11-29T14:05:00Z",
+      "homeTeam": "Crystal Palace FC",
+      "awayTeam": "Hull City AFC"
     },
     {
       "id": 565873,
@@ -148,20 +148,20 @@
       "awayTeam": "Stade Rennais FC 1901"
     },
     {
-      "id": 565871,
-      "status": "TIMED",
-      "competition": "Bundesliga",
-      "startTime": "2026-11-29T16:30:00Z",
-      "homeTeam": "TSG 1899 Hoffenheim",
-      "awayTeam": "FC Augsburg"
-    },
-    {
       "id": 560654,
       "status": "TIMED",
       "competition": "Premier League",
       "startTime": "2026-11-29T16:30:00Z",
       "homeTeam": "Arsenal FC",
       "awayTeam": "Manchester City FC"
+    },
+    {
+      "id": 565871,
+      "status": "TIMED",
+      "competition": "Bundesliga",
+      "startTime": "2026-11-29T16:30:00Z",
+      "homeTeam": "TSG 1899 Hoffenheim",
+      "awayTeam": "FC Augsburg"
     },
     {
       "id": 558512,
@@ -196,6 +196,14 @@
       "awayTeam": "Bayer 04 Leverkusen"
     },
     {
+      "id": 555104,
+      "status": "TIMED",
+      "competition": "Campeonato Brasileiro Série A",
+      "startTime": "2026-11-29T19:00:00Z",
+      "homeTeam": "Coritiba FBC",
+      "awayTeam": "CR Flamengo"
+    },
+    {
       "id": 555109,
       "status": "TIMED",
       "competition": "Campeonato Brasileiro Série A",
@@ -210,14 +218,6 @@
       "startTime": "2026-11-29T19:00:00Z",
       "homeTeam": "NEC",
       "awayTeam": "FC Twente '65"
-    },
-    {
-      "id": 555104,
-      "status": "TIMED",
-      "competition": "Campeonato Brasileiro Série A",
-      "startTime": "2026-11-29T19:00:00Z",
-      "homeTeam": "Coritiba FBC",
-      "awayTeam": "CR Flamengo"
     },
     {
       "id": 559615,
@@ -252,12 +252,12 @@
       "awayTeam": "Sporting Clube de Portugal"
     },
     {
-      "id": 555103,
+      "id": 555107,
       "status": "TIMED",
       "competition": "Campeonato Brasileiro Série A",
       "startTime": "2026-11-29T21:30:00Z",
-      "homeTeam": "SC Corinthians Paulista",
-      "awayTeam": "Grêmio FBPA"
+      "homeTeam": "Mirassol FC",
+      "awayTeam": "CA Paranaense"
     },
     {
       "id": 555106,
@@ -268,12 +268,12 @@
       "awayTeam": "RB Bragantino"
     },
     {
-      "id": 555107,
+      "id": 555103,
       "status": "TIMED",
       "competition": "Campeonato Brasileiro Série A",
       "startTime": "2026-11-29T21:30:00Z",
-      "homeTeam": "Mirassol FC",
-      "awayTeam": "CA Paranaense"
+      "homeTeam": "SC Corinthians Paulista",
+      "awayTeam": "Grêmio FBPA"
     },
     {
       "id": 555100,
@@ -308,20 +308,20 @@
       "awayTeam": "Getafe CF"
     },
     {
-      "id": 567360,
-      "status": "TIMED",
-      "competition": "Primeira Liga",
-      "startTime": "2026-11-30T20:15:00Z",
-      "homeTeam": "Sport Lisboa e Benfica",
-      "awayTeam": "FC Famalicão"
-    },
-    {
       "id": 567359,
       "status": "TIMED",
       "competition": "Primeira Liga",
       "startTime": "2026-11-30T20:15:00Z",
       "homeTeam": "Casa Pia AC",
       "awayTeam": "Sporting Clube de Braga"
+    },
+    {
+      "id": 567360,
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "startTime": "2026-11-30T20:15:00Z",
+      "homeTeam": "Sport Lisboa e Benfica",
+      "awayTeam": "FC Famalicão"
     }
   ]
 }
