@@ -421,6 +421,42 @@
     {
       "channel": "",
       "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/zfym7d1638479420.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/5n9r321770270706.png",
+      "id": "chindia-targoviste-ramnicu-valcea-2026-11-30",
+      "league": "Romanian Liga II",
+      "sport": "Football",
+      "startUtc": "2026-11-30T15:00:00Z",
+      "teamA": "Chindia Târgoviște",
+      "teamB": "Râmnicu Vâlcea"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/2ucq8d1735405311.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/6fhsgc1735404028.png",
+      "id": "rustavi-spaeri-2026-11-30",
+      "league": "Georgian Erovnuli Liga",
+      "sport": "Football",
+      "startUtc": "2026-11-30T15:00:00Z",
+      "teamA": "Rustavi",
+      "teamB": "Spaeri"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/q76xme1790265947.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/o3yz391790265452.png",
+      "id": "shaggar-city-gamo-chencha-2026-11-30",
+      "league": "Ethiopian Premier League",
+      "sport": "Football",
+      "startUtc": "2026-11-30T15:00:00Z",
+      "teamA": "Shaggar City",
+      "teamB": "Gamo Chencha"
+    },
+    {
+      "channel": "",
+      "channels": [],
       "flagA": "https://r2.thesportsdb.com/images/media/team/badge/lu7bxr1581261354.png",
       "flagB": "https://r2.thesportsdb.com/images/media/team/badge/4609ae1617286791.png",
       "id": "sioni-merani-martvili-2026-11-30",
@@ -431,14 +467,211 @@
       "teamB": "Merani Martvili"
     },
     {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/vmf2rw1579627866.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/n3kv1f1722100350.png",
+      "id": "tekstilshchik-ivanovo-yenisey-krasnoyarsk-2026-11-30",
+      "league": "Russian First League",
+      "sport": "Football",
+      "startUtc": "2026-11-30T15:00:00Z",
+      "teamA": "Tekstilshchik Ivanovo",
+      "teamB": "Yenisey Krasnoyarsk"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/tic3ym1534787566.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/g0kite1735403323.png",
+      "id": "torpedo-kutaisi-gagra-2026-11-30",
+      "league": "Georgian Erovnuli Liga",
+      "sport": "Football",
+      "startUtc": "2026-11-30T15:00:00Z",
+      "teamA": "Torpedo Kutaisi",
+      "teamB": "Gagra"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/j4nvuy1677530944.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/o65fn01737686968.png",
+      "id": "al-wehda-al-najma-unaizah-2026-11-30",
+      "league": "Saudi First Division League",
+      "sport": "Football",
+      "startUtc": "2026-11-30T15:15:00Z",
+      "teamA": "Al-Wehda",
+      "teamB": "Al-Najma Unaizah"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/ttvquq1473347331.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/l5056o1565093226.png",
+      "id": "arsenal-tula-sochi-2026-11-30",
+      "league": "Russian First League",
+      "sport": "Football",
+      "startUtc": "2026-11-30T15:30:00Z",
+      "teamA": "Arsenal Tula",
+      "teamB": "Sochi"
+    },
+    {
+      "channel": "UIPM Pentathlon World Cup",
+      "channels": [
+        "UIPM Pentathlon World Cup"
+      ],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/e23et91743907300.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/x2jl9v1730998242.png",
+      "id": "chile-u17-morocco-u17-2026-11-30",
+      "league": "FIFA U-17 World Cup",
+      "sport": "Football",
+      "startUtc": "2026-11-30T15:30:00Z",
+      "teamA": "Chile U17",
+      "teamB": "Morocco U17"
+    },
+    {
+      "channel": "UIPM Pentathlon World Cup",
+      "channels": [
+        "UIPM Pentathlon World Cup",
+        "FIFA+ Spain"
+      ],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/sw2onx1730999560.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/8rwdzu1730998784.png",
+      "id": "spain-u17-uzbekistan-u17-2026-11-30",
+      "league": "FIFA U-17 World Cup",
+      "sport": "Football",
+      "startUtc": "2026-11-30T15:30:00Z",
+      "teamA": "Spain U17",
+      "teamB": "Uzbekistan U17"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/9jwk7o1513952059.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/96s34o1776827629.png",
+      "id": "goztepe-trabzonspor-2026-11-30",
+      "league": "Turkish Super Lig",
+      "sport": "Football",
+      "startUtc": "2026-11-30T16:00:00Z",
+      "teamA": "Göztepe",
+      "teamB": "Trabzonspor"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/sqrxsr1421791799.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/tfjplc1660849983.png",
+      "id": "shakhtar-donetsk-bukovyna-chernivtsi-2026-11-30",
+      "league": "Ukrainian Premier League",
+      "sport": "Football",
+      "startUtc": "2026-11-30T16:00:00Z",
+      "teamA": "Shakhtar Donetsk",
+      "teamB": "Bukovyna Chernivtsi"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/llqr4k1532855627.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/b1qajc1750699178.png",
+      "id": "miedz-legnica-polonia-bytom-2026-11-30",
+      "league": "Polish I liga",
+      "sport": "Football",
+      "startUtc": "2026-11-30T16:15:00Z",
+      "teamA": "Miedź Legnica",
+      "teamB": "Polonia Bytom"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/i93d561579627760.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/zpj2el1754674286.png",
+      "id": "fakel-voronezh-spartak-moscow-2026-11-30",
+      "league": "Russian Football Premier League",
+      "sport": "Football",
+      "startUtc": "2026-11-30T16:30:00Z",
+      "teamA": "Fakel Voronezh",
+      "teamB": "Spartak Moscow"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/np2nxb1692253751.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/m0dde91692251122.png",
+      "id": "kazma-al-fahaheel-2026-11-30",
+      "league": "Kuwait Premier League",
+      "sport": "Football",
+      "startUtc": "2026-11-30T16:35:00Z",
+      "teamA": "Kazma",
+      "teamB": "Al-Fahaheel"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/7ufktc1785094180.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/woqyek1560080254.png",
+      "id": "algeria-women-nigeria-women-2026-11-30",
+      "league": "International Friendlies Women",
+      "sport": "Football",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "teamA": "Algeria Women",
+      "teamB": "Nigeria Women"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/e8v3011664188566.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/axtvuc1579019984.png",
+      "id": "hapoel-afula-bnei-yehuda-2026-11-30",
+      "league": "Israeli Liga Leumit",
+      "sport": "Football",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "teamA": "Hapoel Afula",
+      "teamB": "Bnei Yehuda"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/h7annf1513886063.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/ccwrfk1715765767.png",
+      "id": "hapoel-ra-anana-ashdod-2026-11-30",
+      "league": "Israeli Liga Leumit",
+      "sport": "Football",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "teamA": "Hapoel Ra'anana",
+      "teamB": "Ashdod"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/x1tspx1781827173.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/8lsfra1751280876.png",
+      "id": "hapoel-rishon-lezion-ironi-modi-in-2026-11-30",
+      "league": "Israeli Liga Leumit",
+      "sport": "Football",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "teamA": "Hapoel Rishon LeZion",
+      "teamB": "Ironi Modi'in"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/vup1i81656016654.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/nmd7vt1779579017.png",
+      "id": "nea-salamis-famagusta-omonia-nicosia-2026-11-30",
+      "league": "Cypriot First Division",
+      "sport": "Football",
+      "startUtc": "2026-11-30T17:00:00Z",
+      "teamA": "Nea Salamis Famagusta",
+      "teamB": "Omonia Nicosia"
+    },
+    {
       "channel": "Bein Sports 1",
       "channels": [
         "Bein Sports 1",
         "beIN SPORTS",
         "beIN SPORTS XTRA"
       ],
-      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/j4vznr1567365249.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/qix5ku1780561327.png",
       "id": "lecce-atalanta-2026-11-30",
       "league": "Italian Serie A",
       "sport": "Football",
@@ -635,6 +868,18 @@
     {
       "channel": "",
       "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/aw16971692812239.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/emqz5c1782687922.png",
+      "id": "mash-al-mubarek-neftchi-fergana-2026-12-02",
+      "league": "Uzbekistan Super League",
+      "sport": "Football",
+      "startUtc": "2026-12-02T11:00:00Z",
+      "teamA": "Mash'al Mubarek",
+      "teamB": "Neftchi Fergana"
+    },
+    {
+      "channel": "",
+      "channels": [],
       "flagA": "https://r2.thesportsdb.com/images/media/team/badge/4wv7i21717397649.png",
       "flagB": "https://r2.thesportsdb.com/images/media/team/badge/6zg64n1754285340.png",
       "id": "shkendija-arsimi-2026-12-02",
@@ -643,18 +888,6 @@
       "startUtc": "2026-12-02T11:00:00Z",
       "teamA": "Shkëndija",
       "teamB": "Arsimi"
-    },
-    {
-      "channel": "",
-      "channels": [],
-      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/9ol54t1717398191.png",
-      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/rkarpi1717396094.png",
-      "id": "struga-tikvesh-2026-12-02",
-      "league": "Macedonian First League",
-      "sport": "Football",
-      "startUtc": "2026-12-02T11:00:00Z",
-      "teamA": "Struga",
-      "teamB": "Tikvesh"
     },
     {
       "channel": "",
@@ -908,5 +1141,5 @@
     }
   ],
   "generator": "BDlivetv Events Bot",
-  "updatedAt": "2026-11-30T05:14:01Z"
+  "updatedAt": "2026-11-30T17:58:04Z"
 }
