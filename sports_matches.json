@@ -1,11 +1,11 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-11-30T10:51:36Z",
+  "updatedAt": "2026-11-30T23:51:14Z",
   "count": 6,
   "matches": [
     {
       "id": 558516,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "startTime": "2026-11-30T17:30:00Z",
       "homeTeam": "US Lecce",
@@ -13,7 +13,7 @@
     },
     {
       "id": 558510,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "startTime": "2026-11-30T19:45:00Z",
       "homeTeam": "Cagliari Calcio",
@@ -21,27 +21,27 @@
     },
     {
       "id": 564763,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "startTime": "2026-11-30T20:00:00Z",
       "homeTeam": "RCD Espanyol de Barcelona",
       "awayTeam": "Getafe CF"
     },
     {
-      "id": 567360,
-      "status": "TIMED",
-      "competition": "Primeira Liga",
-      "startTime": "2026-11-30T20:15:00Z",
-      "homeTeam": "Sport Lisboa e Benfica",
-      "awayTeam": "FC Famalicão"
-    },
-    {
       "id": 567359,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "startTime": "2026-11-30T20:15:00Z",
       "homeTeam": "Casa Pia AC",
       "awayTeam": "Sporting Clube de Braga"
+    },
+    {
+      "id": 567360,
+      "status": "FINISHED",
+      "competition": "Primeira Liga",
+      "startTime": "2026-11-30T20:15:00Z",
+      "homeTeam": "Sport Lisboa e Benfica",
+      "awayTeam": "FC Famalicão"
     },
     {
       "id": 560668,
