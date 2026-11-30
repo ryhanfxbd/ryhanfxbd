@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-11-30T01:43:59Z",
+  "updatedAt": "2026-11-30T10:51:36Z",
   "count": 6,
   "matches": [
     {
@@ -28,20 +28,20 @@
       "awayTeam": "Getafe CF"
     },
     {
-      "id": 567359,
-      "status": "TIMED",
-      "competition": "Primeira Liga",
-      "startTime": "2026-11-30T20:15:00Z",
-      "homeTeam": "Casa Pia AC",
-      "awayTeam": "Sporting Clube de Braga"
-    },
-    {
       "id": 567360,
       "status": "TIMED",
       "competition": "Primeira Liga",
       "startTime": "2026-11-30T20:15:00Z",
       "homeTeam": "Sport Lisboa e Benfica",
       "awayTeam": "FC Famalicão"
+    },
+    {
+      "id": 567359,
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "startTime": "2026-11-30T20:15:00Z",
+      "homeTeam": "Casa Pia AC",
+      "awayTeam": "Sporting Clube de Braga"
     },
     {
       "id": 560668,
