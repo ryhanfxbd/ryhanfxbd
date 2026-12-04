@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T09:39:36Z",
+  "updatedAt": "2026-12-04T20:17:20Z",
   "generator": "BDlivetv Auto Update",
   "sources": {
     "app/Aynaott.m3u": {
       "total": 138,
-      "ok": 74,
+      "ok": 72,
       "restricted": 13,
       "dead": [
         {
@@ -15,11 +15,6 @@
         {
           "name": "T Sports HD",
           "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
-          "name": "Duronto TV",
-          "url": "https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8",
           "reason": "HTTP 404"
         },
         {
@@ -35,6 +30,11 @@
         {
           "name": "Channel 9",
           "url": "https://tvsen6.aynaott.com/kajlsd57jnkdf/index.m3u8",
+          "reason": "HTTP 404"
+        },
+        {
+          "name": "Sangeet Bangla",
+          "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
           "reason": "HTTP 404"
         },
         {
@@ -60,6 +60,16 @@
         {
           "name": "B4U Hitz",
           "url": "https://tvsen6.aynaott.com/B4UHitz/index.m3u8",
+          "reason": "HTTP 404"
+        },
+        {
+          "name": "Goldmines Bollywood",
+          "url": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8",
+          "reason": "HTTP 404"
+        },
+        {
+          "name": "Goldmines Movies",
+          "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
           "reason": "HTTP 404"
         }
       ],
@@ -3242,7 +3252,7 @@
     },
     "app/BDLiveTV all2.m3u": {
       "total": 1272,
-      "ok": 930,
+      "ok": 929,
       "restricted": 96,
       "dead": [
         {
@@ -3376,6 +3386,16 @@
           "reason": "HTTP 404"
         },
         {
+          "name": "MNTV (Tamil)",
+          "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
+          "reason": "HTTP 404"
+        },
+        {
+          "name": "Raj TV",
+          "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
+          "reason": "HTTP 404"
+        },
+        {
           "name": "Sony Entertainment TV",
           "url": "https://drk6xq0vhn.gpcdn.net/live/sony_ent_hd_abr/index.m3u8",
           "reason": "HTTP 404"
@@ -3476,11 +3496,6 @@
           "reason": "HTTP 404"
         },
         {
-          "name": "Travel Channel",
-          "url": "https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
           "name": "Cartoon Network",
           "url": "https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8",
           "reason": "HTTP 404"
@@ -3503,11 +3518,6 @@
         {
           "name": "Sony Yay",
           "url": "https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
-          "name": "ZB Cartoon",
-          "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
           "reason": "HTTP 404"
         },
         {
@@ -3671,6 +3681,11 @@
           "reason": "HTTP 404"
         },
         {
+          "name": "B4U Kadak",
+          "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+          "reason": "HTTP 404"
+        },
+        {
           "name": "B4U Movies",
           "url": "https://drk6xq0vhn.gpcdn.net/live/b4u_movies_abr/index.m3u8",
           "reason": "HTTP 404"
@@ -3731,6 +3746,11 @@
           "reason": "HTTP 404"
         },
         {
+          "name": "Dangal",
+          "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+          "reason": "HTTP 404"
+        },
+        {
           "name": "Discovery",
           "url": "https://drk6xq0vhn.gpcdn.net/live/discovery_sd_abr/index.m3u8",
           "reason": "HTTP 404"
@@ -3738,11 +3758,6 @@
         {
           "name": "Discovery Kids",
           "url": "https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
-          "name": "Duronto TV",
-          "url": "https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8",
           "reason": "HTTP 404"
         },
         {
@@ -3756,8 +3771,8 @@
           "reason": "HTTP 404"
         },
         {
-          "name": "G TV",
-          "url": "https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8",
+          "name": "Goldmines Movies",
+          "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
           "reason": "HTTP 404"
         },
         {
@@ -3788,6 +3803,11 @@
         {
           "name": "Jamuna TV",
           "url": "https://stream.ottplus.live/live/jamuna_tv_abr/index.m3u8",
+          "reason": "HTTP 404"
+        },
+        {
+          "name": "Love Nature",
+          "url": "http://27.124.71.27/Love_Nature/index.m3u8",
           "reason": "HTTP 404"
         },
         {
@@ -3896,11 +3916,6 @@
           "reason": "HTTP 404"
         },
         {
-          "name": "Independent TV",
-          "url": "https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/index.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
           "name": "Nick",
           "url": "https://homair-tv-production.up.railway.app/api/play/NICK.m3u8",
           "reason": "HTTP 404"
@@ -3991,6 +4006,11 @@
           "name": "Spondon",
           "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
           "reason": "connection error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nktv.smartstream.video'. (_ssl.c:1018) (could not verify)"
+        },
+        {
+          "name": "Suriyan TV",
+          "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
+          "reason": "HTTP 503 (server error, could not verify)"
         },
         {
           "name": "BSTV",
@@ -4200,11 +4220,6 @@
         {
           "name": "Super Hungama",
           "url": "http://103.185.24.134:3001/SUPER-HUNGAMA/index.m3u8",
-          "reason": "connection error: timed out (could not verify)"
-        },
-        {
-          "name": "Vision (India)",
-          "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
           "reason": "connection error: timed out (could not verify)"
         },
         {
@@ -4481,7 +4496,7 @@
     },
     "app/BDlivetv.m3u": {
       "total": 285,
-      "ok": 174,
+      "ok": 176,
       "restricted": 22,
       "dead": [
         {
@@ -4525,11 +4540,6 @@
           "reason": "HTTP 404"
         },
         {
-          "name": "Peace TV Bangla",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
           "name": "Discovery Kids",
           "url": "https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8",
           "reason": "HTTP 404"
@@ -4557,6 +4567,11 @@
         {
           "name": "Discovery Bangla 2",
           "url": "https://jioplaylistdown.yecic62314.workers.dev/live.m3u8?id=573",
+          "reason": "HTTP 404"
+        },
+        {
+          "name": "Love Natural",
+          "url": "http://27.124.71.27/Love_Nature/index.m3u8",
           "reason": "HTTP 404"
         },
         {
@@ -4642,16 +4657,6 @@
         {
           "name": "T Sports HD",
           "url": "http://103.158.133.53:8080/viralclub/index.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
-          "name": "ZB Cartun TV",
-          "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
-          "name": "ZB Cartoon TV",
-          "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
           "reason": "HTTP 404"
         },
         {
@@ -4814,7 +4819,7 @@
         {
           "name": "Bhi Channel",
           "url": "http://15.235.185.236/hls/bhi.m3u8",
-          "reason": "connection error: [Errno 111] Connection refused (could not verify)"
+          "reason": "connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018) (could not verify)"
         },
         {
           "name": "Star movies",
@@ -4829,7 +4834,7 @@
         {
           "name": "Bhi Channel",
           "url": "http://15.235.185.236/hls/bhi.m3u8",
-          "reason": "connection error: [Errno 111] Connection refused (could not verify)"
+          "reason": "connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018) (could not verify)"
         },
         {
           "name": "Citizen TV",
@@ -4874,17 +4879,17 @@
         {
           "name": "Jalsha Movies🇮🇳",
           "url": "http://103.151.61.12/Jalsha_Movie/tracks-v1a1/mono.m3u8",
-          "reason": "connection error: timed out (could not verify)"
+          "reason": "connection error: [Errno 111] Connection refused (could not verify)"
         },
         {
           "name": "Star Jalsha",
           "url": "http://103.151.61.12/Star_Jalsha/tracks-v1a1/mono.m3u8",
-          "reason": "connection error: timed out (could not verify)"
+          "reason": "connection error: [Errno 111] Connection refused (could not verify)"
         },
         {
           "name": "Colors Bangla",
           "url": "http://103.151.61.12/COLORS_BANHLA/tracks-v1a1/mono.m3u8",
-          "reason": "connection error: timed out (could not verify)"
+          "reason": "connection error: [Errno 111] Connection refused (could not verify)"
         },
         {
           "name": "Zee Bangla",
@@ -5430,14 +5435,9 @@
     },
     "app/Cartoon.m3u": {
       "total": 23,
-      "ok": 8,
+      "ok": 10,
       "restricted": 1,
       "dead": [
-        {
-          "name": "Duronto TV",
-          "url": "https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8",
-          "reason": "HTTP 404"
-        },
         {
           "name": "Sony YaY!",
           "url": "https://stream.ottplus.live/live/sony_yay_abr/live/sony_yay_720/chunks.m3u8",
@@ -5451,11 +5451,6 @@
         {
           "name": "Pogo",
           "url": "https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
-          "name": "ZB CARTOON",
-          "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
           "reason": "HTTP 404"
         }
       ],
@@ -5509,7 +5504,7 @@
     },
     "app/LiveTV_Favorites_1.m3u": {
       "total": 171,
-      "ok": 94,
+      "ok": 95,
       "restricted": 13,
       "dead": [
         {
@@ -5813,11 +5808,6 @@
           "name": "StarPlus",
           "url": "http://51.75.127.199:3141/starplus/index.m3u8",
           "reason": "connection error: [Errno 111] Connection refused (could not verify)"
-        },
-        {
-          "name": "Vision",
-          "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
-          "reason": "connection error: timed out (could not verify)"
         },
         {
           "name": "Zee TV",
@@ -6669,17 +6659,12 @@
     },
     "app/channels.m3u": {
       "total": 45,
-      "ok": 20,
+      "ok": 21,
       "restricted": 5,
       "dead": [
         {
           "name": "ATN Music (360p)",
           "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8",
-          "reason": "HTTP 404"
-        },
-        {
-          "name": "Duronto TV (720p)",
-          "url": "https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8",
           "reason": "HTTP 404"
         },
         {
@@ -7819,135 +7804,9 @@
     "app/jio_tv.m3u": {
       "total": 1269,
       "ok": 0,
-      "restricted": 1244,
+      "restricted": 1269,
       "dead": [],
-      "unknown": [
-        {
-          "name": "Kushi TV",
-          "url": "https://hey-lookme.shop/live.php?id=558",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Sun Life",
-          "url": "https://hey-lookme.shop/live.php?id=682",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "DD Sahayadri",
-          "url": "https://hey-lookme.shop/live.php?id=695",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "News18 Odia",
-          "url": "https://hey-lookme.shop/live.php?id=696",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Sony aath",
-          "url": "https://hey-lookme.shop/live.php?id=697",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Aakash Aath",
-          "url": "https://hey-lookme.shop/live.php?id=698",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "JUS HINDI HD",
-          "url": "https://hey-lookme.shop/live.php?id=960",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "TEST3 HD",
-          "url": "https://hey-lookme.shop/live.php?id=1059",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Maa Music",
-          "url": "https://hey-lookme.shop/live.php?id=1129",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Star Utsav Movies",
-          "url": "https://hey-lookme.shop/live.php?id=1136",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Ambabai Temple-Kolhapur",
-          "url": "https://hey-lookme.shop/live.php?id=1228",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "PTC VR",
-          "url": "https://hey-lookme.shop/live.php?id=1230",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "BRK News",
-          "url": "https://hey-lookme.shop/live.php?id=1263",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Studio One",
-          "url": "https://hey-lookme.shop/live.php?id=1274",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "RT India",
-          "url": "https://hey-lookme.shop/live.php?id=1338",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "ALI TV",
-          "url": "https://hey-lookme.shop/live.php?id=1355",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "KITE VICTERS",
-          "url": "https://hey-lookme.shop/live.php?id=1429",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "BBC News Hindi",
-          "url": "https://hey-lookme.shop/live.php?id=1431",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Ananda Barta",
-          "url": "https://hey-lookme.shop/live.php?id=1796",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Punjab Plus",
-          "url": "https://hey-lookme.shop/live.php?id=1868",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Samay Kolkata",
-          "url": "https://hey-lookme.shop/live.php?id=2228",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Maya Tv",
-          "url": "https://hey-lookme.shop/live.php?id=3008",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "News 24x7",
-          "url": "https://hey-lookme.shop/live.php?id=3042",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Rajya 24 News",
-          "url": "https://hey-lookme.shop/live.php?id=3117",
-          "reason": "HTTP 508 (server error, could not verify)"
-        },
-        {
-          "name": "Aaryaa TV",
-          "url": "https://hey-lookme.shop/live.php?id=3395",
-          "reason": "HTTP 508 (server error, could not verify)"
-        }
-      ]
+      "unknown": []
     },
     "app/live_sports.m3u": {
       "total": 9,
