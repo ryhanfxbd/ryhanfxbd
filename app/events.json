@@ -1,70 +1,6 @@
 {
   "events": [
     {
-      "channel": "",
-      "channels": [],
-      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/77dogk1795669667.png",
-      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png",
-      "id": "athletico-paranaense-sao-paulo-2026-12-03",
-      "league": "Brazilian Serie A",
-      "sport": "Football",
-      "startUtc": "2026-12-03T00:30:00Z",
-      "teamA": "Athletico Paranaense",
-      "teamB": "São Paulo"
-    },
-    {
-      "channel": "",
-      "channels": [],
-      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/xuvtsv1473539308.png",
-      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/x5lixs1743742872.png",
-      "id": "bahia-atletico-mineiro-2026-12-03",
-      "league": "Brazilian Serie A",
-      "sport": "Football",
-      "startUtc": "2026-12-03T00:30:00Z",
-      "teamA": "Bahia",
-      "teamB": "Atlético Mineiro"
-    },
-    {
-      "channel": "",
-      "channels": [],
-      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/2p7tl41701423595.png",
-      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/stvvwp1473538082.png",
-      "id": "bragantino-fluminense-2026-12-03",
-      "league": "Brazilian Serie A",
-      "sport": "Football",
-      "startUtc": "2026-12-03T00:30:00Z",
-      "teamA": "Bragantino",
-      "teamB": "Fluminense"
-    },
-    {
-      "channel": "",
-      "channels": [],
-      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/llghxr1721480701.png",
-      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/y9hem51721480707.png",
-      "id": "abu-dhabi-knight-riders-gulf-giants-2026-12-03",
-      "league": "International League T20",
-      "sport": "Cricket",
-      "startUtc": "2026-12-03T14:30:00Z",
-      "teamA": "Abu Dhabi Knight Riders",
-      "teamB": "Gulf Giants"
-    },
-    {
-      "channel": "Star Sports Select 1",
-      "channels": [
-        "Star Sports Select 1",
-        "TNT Sport 1",
-        "Bein Sports 1"
-      ],
-      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "id": "tottenham-hotspur-fulham-2026-12-03",
-      "league": "English Premier League",
-      "sport": "Football",
-      "startUtc": "2026-12-03T20:00:00Z",
-      "teamA": "Tottenham Hotspur",
-      "teamB": "Fulham"
-    },
-    {
       "channel": "Nepal one",
       "channels": [
         "Nepal one",
@@ -149,30 +85,6 @@
       "teamB": "Viking"
     },
     {
-      "channel": "",
-      "channels": [],
-      "flagA": "",
-      "flagB": "",
-      "id": "telstar-groningen-2026-12-04",
-      "league": "Eredivisie",
-      "sport": "Football",
-      "startUtc": "2026-12-04T19:00:00Z",
-      "teamA": "Telstar",
-      "teamB": "Groningen"
-    },
-    {
-      "channel": "",
-      "channels": [],
-      "flagA": "",
-      "flagB": "",
-      "id": "bayern-munich-paderborn-07-2026-12-04",
-      "league": "Bundesliga",
-      "sport": "Football",
-      "startUtc": "2026-12-04T19:30:00Z",
-      "teamA": "Bayern Munich",
-      "teamB": "Paderborn 07"
-    },
-    {
       "channel": "Sony Ten Sports 2 HD",
       "channels": [
         "Sony Ten Sports 2 HD",
@@ -239,38 +151,14 @@
     {
       "channel": "",
       "channels": [],
-      "flagA": "",
-      "flagB": "",
-      "id": "deportivo-alaves-espanyol-2026-12-04",
-      "league": "Primera Division",
-      "sport": "Football",
-      "startUtc": "2026-12-04T20:00:00Z",
-      "teamA": "Deportivo Alavés",
-      "teamB": "Espanyol"
-    },
-    {
-      "channel": "",
-      "channels": [],
-      "flagA": "",
-      "flagB": "",
-      "id": "sheffield-united-west-ham-united-2026-12-04",
-      "league": "Championship",
-      "sport": "Football",
-      "startUtc": "2026-12-04T20:00:00Z",
-      "teamA": "Sheffield United",
-      "teamB": "West Ham United"
-    },
-    {
-      "channel": "",
-      "channels": [],
-      "flagA": "",
-      "flagB": "",
-      "id": "sporting-cp-cs-maritimo-2026-12-04",
-      "league": "Primeira Liga",
-      "sport": "Football",
-      "startUtc": "2026-12-04T20:15:00Z",
-      "teamA": "Sporting CP",
-      "teamB": "CS Marítimo"
+      "flagA": "🇦🇪",
+      "flagB": "https://g.cricapi.com/iapi/619-637877088641021958.webp?w=48",
+      "id": "united-arab-emirates-jersey-2026-12-05",
+      "league": "United Arab Emirates vs Jersey",
+      "sport": "Cricket",
+      "startUtc": "2026-12-05T04:15:00Z",
+      "teamA": "United Arab Emirates",
+      "teamB": "Jersey"
     },
     {
       "channel": "",
@@ -1105,6 +993,18 @@
       "teamB": "Sharjah Warriorz"
     },
     {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "heerenveen-cambuur-leeuwarden-2026-12-06",
+      "league": "Eredivisie",
+      "sport": "Football",
+      "startUtc": "2026-12-06T11:15:00Z",
+      "teamA": "Heerenveen",
+      "teamB": "Cambuur-Leeuwarden"
+    },
+    {
       "channel": "Bein Sports 1",
       "channels": [
         "Bein Sports 1",
@@ -1121,6 +1021,30 @@
       "teamB": "Torino"
     },
     {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "burnley-preston-north-end-2026-12-06",
+      "league": "Championship",
+      "sport": "Football",
+      "startUtc": "2026-12-06T12:00:00Z",
+      "teamA": "Burnley",
+      "teamB": "Preston North End"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "ca-osasuna-elche-2026-12-06",
+      "league": "Primera Division",
+      "sport": "Football",
+      "startUtc": "2026-12-06T13:00:00Z",
+      "teamA": "CA Osasuna",
+      "teamB": "Elche"
+    },
+    {
       "channel": "Bein Sports 1",
       "channels": [
         "Bein Sports 1",
@@ -1135,6 +1059,42 @@
       "startUtc": "2026-12-06T13:00:00Z",
       "teamA": "Osasuna",
       "teamB": "Elche"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "ajax-utrecht-2026-12-06",
+      "league": "Eredivisie",
+      "sport": "Football",
+      "startUtc": "2026-12-06T13:30:00Z",
+      "teamA": "Ajax",
+      "teamB": "Utrecht"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "go-ahead-eagles-twente-65-2026-12-06",
+      "league": "Eredivisie",
+      "sport": "Football",
+      "startUtc": "2026-12-06T13:30:00Z",
+      "teamA": "Go Ahead Eagles",
+      "teamB": "Twente '65"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "es-troyes-ac-lyon-2026-12-06",
+      "league": "Ligue 1",
+      "sport": "Football",
+      "startUtc": "2026-12-06T14:00:00Z",
+      "teamA": "ES Troyes AC",
+      "teamB": "Lyon"
     },
     {
       "channel": "Star Sports Select 1",
@@ -1169,6 +1129,18 @@
       "teamB": "Atalanta"
     },
     {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "lazio-atalanta-bc-2026-12-06",
+      "league": "Serie A",
+      "sport": "Football",
+      "startUtc": "2026-12-06T14:00:00Z",
+      "teamA": "Lazio",
+      "teamB": "Atalanta BC"
+    },
+    {
       "channel": "Star Sports Select 1",
       "channels": [
         "Star Sports Select 1",
@@ -1183,6 +1155,18 @@
       "startUtc": "2026-12-06T14:00:00Z",
       "teamA": "Newcastle United",
       "teamB": "Sunderland"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "newcastle-united-sunderland-afc-2026-12-06",
+      "league": "Premier League",
+      "sport": "Football",
+      "startUtc": "2026-12-06T14:00:00Z",
+      "teamA": "Newcastle United",
+      "teamB": "Sunderland AFC"
     },
     {
       "channel": "Bein Sports 1",
@@ -1247,6 +1231,42 @@
     {
       "channel": "",
       "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "cf-estrela-da-amadora-gil-vicente-2026-12-06",
+      "league": "Primeira Liga",
+      "sport": "Football",
+      "startUtc": "2026-12-06T15:30:00Z",
+      "teamA": "CF Estrela da Amadora",
+      "teamB": "Gil Vicente"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "rio-ave-casa-pia-ac-2026-12-06",
+      "league": "Primeira Liga",
+      "sport": "Football",
+      "startUtc": "2026-12-06T15:30:00Z",
+      "teamA": "Rio Ave",
+      "teamB": "Casa Pia AC"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "ado-den-haag-sbv-excelsior-2026-12-06",
+      "league": "Eredivisie",
+      "sport": "Football",
+      "startUtc": "2026-12-06T15:45:00Z",
+      "teamA": "ADO Den Haag",
+      "teamB": "SBV Excelsior"
+    },
+    {
+      "channel": "",
+      "channels": [],
       "flagA": "https://r2.thesportsdb.com/images/media/team/badge/981eyj1690696173.png",
       "flagB": "https://r2.thesportsdb.com/images/media/team/badge/9se6qv1690695269.png",
       "id": "kfum-kameratene-oslo-fredrikstad-2026-12-06",
@@ -1283,6 +1303,30 @@
       "startUtc": "2026-12-06T16:15:00Z",
       "teamA": "Stade Rennais",
       "teamB": "Brest"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "stade-rennais-stade-brestois-29-2026-12-06",
+      "league": "Ligue 1",
+      "sport": "Football",
+      "startUtc": "2026-12-06T16:15:00Z",
+      "teamA": "Stade Rennais",
+      "teamB": "Stade Brestois 29"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "sv-07-elversberg-vfb-stuttgart-2026-12-06",
+      "league": "Bundesliga",
+      "sport": "Football",
+      "startUtc": "2026-12-06T16:30:00Z",
+      "teamA": "SV 07 Elversberg",
+      "teamB": "VfB Stuttgart"
     },
     {
       "channel": "Sony Ten Sports 2 HD",
@@ -1351,6 +1395,18 @@
     {
       "channel": "",
       "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "gd-estoril-praia-vitoria-2026-12-06",
+      "league": "Primeira Liga",
+      "sport": "Football",
+      "startUtc": "2026-12-06T18:00:00Z",
+      "teamA": "GD Estoril Praia",
+      "teamB": "Vitória"
+    },
+    {
+      "channel": "",
+      "channels": [],
       "flagA": "https://r2.thesportsdb.com/images/media/team/badge/zft1oc1639776721.png",
       "flagB": "https://r2.thesportsdb.com/images/media/team/badge/3tzlt31691821291.png",
       "id": "hamarkameratene-sandefjord-2026-12-06",
@@ -1393,6 +1449,18 @@
       "teamB": "Nice"
     },
     {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "marseille-ogc-nice-2026-12-06",
+      "league": "Ligue 1",
+      "sport": "Football",
+      "startUtc": "2026-12-06T19:45:00Z",
+      "teamA": "Marseille",
+      "teamB": "OGC Nice"
+    },
+    {
       "channel": "Bein Sports 1",
       "channels": [
         "Bein Sports 1",
@@ -1409,6 +1477,33 @@
       "startUtc": "2026-12-06T20:00:00Z",
       "teamA": "Atlético Madrid",
       "teamB": "Real Betis"
+    },
+    {
+      "channel": "Real Madrid TV English",
+      "channels": [
+        "Real Madrid TV English",
+        "Real Madrid TV (726p)"
+      ],
+      "flagA": "",
+      "flagB": "",
+      "id": "atletico-madrid-real-betis-balompie-2026-12-06",
+      "league": "Primera Division",
+      "sport": "Football",
+      "startUtc": "2026-12-06T20:00:00Z",
+      "teamA": "Atlético Madrid",
+      "teamB": "Real Betis Balompié"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "",
+      "flagB": "",
+      "id": "famalicao-academico-de-viseu-2026-12-06",
+      "league": "Primeira Liga",
+      "sport": "Football",
+      "startUtc": "2026-12-06T20:30:00Z",
+      "teamA": "Famalicão",
+      "teamB": "Académico de Viseu"
     },
     {
       "channel": "Gazi TV",
@@ -1499,8 +1594,209 @@
       "startUtc": "2026-12-07T20:00:00Z",
       "teamA": "Sevilla",
       "teamB": "Málaga"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/kg05i01732939898.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/ripku81687960766.png",
+      "id": "mladost-donja-gorica-otrant-olympic-2026-12-08",
+      "league": "Montenegrin First League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T12:00:00Z",
+      "teamA": "Mladost Donja Gorica",
+      "teamB": "Otrant-Olympic"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/gjjqbd1579467296.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/hpsnzi1579467203.png",
+      "id": "rudar-pljevlja-grbalj-2026-12-08",
+      "league": "Montenegrin Second League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T12:00:00Z",
+      "teamA": "Rudar Pljevlja",
+      "teamB": "Grbalj"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/f95loc1721480695.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/gq0stf1721480730.png",
+      "id": "dubai-capitals-sharjah-warriorz-2026-12-08",
+      "league": "International League T20",
+      "sport": "Cricket",
+      "startUtc": "2026-12-08T14:30:00Z",
+      "teamA": "Dubai Capitals",
+      "teamB": "Sharjah Warriorz"
+    },
+    {
+      "channel": "Sony Ten Sports 1 HD",
+      "channels": [
+        "Sony Ten Sports 1 HD",
+        "Sony Ten 1 HD",
+        "Bein Sports 1",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+      "id": "viking-fk-feyenoord-rotterdam-2026-12-08",
+      "league": "UEFA Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T17:45:00Z",
+      "teamA": "Viking FK",
+      "teamB": "Feyenoord Rotterdam"
+    },
+    {
+      "channel": "Sony Ten Sports 1 HD",
+      "channels": [
+        "Sony Ten Sports 1 HD",
+        "Sony Ten 1 HD",
+        "Bein Sports 1",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+      "id": "villarreal-sabah-fk-2026-12-08",
+      "league": "UEFA Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T17:45:00Z",
+      "teamA": "Villarreal",
+      "teamB": "Sabah FK"
+    },
+    {
+      "channel": "Sony Ten Sports 1 HD",
+      "channels": [
+        "Sony Ten Sports 1 HD",
+        "Sony Ten 1 HD",
+        "Bein Sports 1",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+      "id": "aek-athens-galatasaray-2026-12-08",
+      "league": "UEFA Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T20:00:00Z",
+      "teamA": "AEK Athens",
+      "teamB": "Galatasaray"
+    },
+    {
+      "channel": "Sony Ten Sports 1 HD",
+      "channels": [
+        "Sony Ten Sports 1 HD",
+        "Sony Ten 1 HD",
+        "Bein Sports 1",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+      "id": "as-roma-sporting-cp-2026-12-08",
+      "league": "UEFA Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T20:00:00Z",
+      "teamA": "AS Roma",
+      "teamB": "Sporting CP"
+    },
+    {
+      "channel": "Sony Ten Sports 1 HD",
+      "channels": [
+        "Sony Ten Sports 1 HD",
+        "Sony Ten 1 HD",
+        "Bein Sports 1",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "id": "aston-villa-paris-saint-germain-2026-12-08",
+      "league": "UEFA Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T20:00:00Z",
+      "teamA": "Aston Villa",
+      "teamB": "Paris Saint-Germain"
+    },
+    {
+      "channel": "Sony Ten Sports 1 HD",
+      "channels": [
+        "Sony Ten Sports 1 HD",
+        "Sony Ten 1 HD",
+        "Bein Sports 1",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "id": "barcelona-manchester-city-2026-12-08",
+      "league": "UEFA Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T20:00:00Z",
+      "teamA": "Barcelona",
+      "teamB": "Manchester City"
+    },
+    {
+      "channel": "Sony Ten Sports 1 HD",
+      "channels": [
+        "Sony Ten Sports 1 HD",
+        "Sony Ten 1 HD",
+        "Bein Sports 1",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+      "id": "bayern-munich-slavia-prague-2026-12-08",
+      "league": "UEFA Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T20:00:00Z",
+      "teamA": "Bayern Munich",
+      "teamB": "Slavia Prague"
+    },
+    {
+      "channel": "Sony Ten Sports 1 HD",
+      "channels": [
+        "Sony Ten Sports 1 HD",
+        "Sony Ten 1 HD",
+        "Bein Sports 1",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+      "id": "manchester-united-rb-leipzig-2026-12-08",
+      "league": "UEFA Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T20:00:00Z",
+      "teamA": "Manchester United",
+      "teamB": "RB Leipzig"
+    },
+    {
+      "channel": "Sony Ten Sports 1 HD",
+      "channels": [
+        "Sony Ten Sports 1 HD",
+        "Sony Ten 1 HD",
+        "Bein Sports 1",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+      "id": "napoli-club-brugge-2026-12-08",
+      "league": "UEFA Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-08T20:00:00Z",
+      "teamA": "Napoli",
+      "teamB": "Club Brugge"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/yutyxs1467459956.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/advjg71780068902.png",
+      "id": "west-ham-united-middlesbrough-2026-12-08",
+      "league": "English League Championship",
+      "sport": "Football",
+      "startUtc": "2026-12-08T20:00:00Z",
+      "teamA": "West Ham United",
+      "teamB": "Middlesbrough"
     }
   ],
   "generator": "BDlivetv Events Bot",
-  "updatedAt": "2026-12-04T20:19:19Z"
+  "updatedAt": "2026-12-05T05:18:42Z"
 }
