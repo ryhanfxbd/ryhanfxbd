@@ -161,6 +161,21 @@
       "teamB": "Jersey"
     },
     {
+      "channel": "STAR SPORTS 1 HD",
+      "channels": [
+        "STAR SPORTS 1 HD",
+        "STAR SPORTS 2 HD"
+      ],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/xfjwdt1796375038.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/r29zl61796375140.png",
+      "id": "perth-scorchers-women-sydney-sixers-women-2026-12-05",
+      "league": "Australian Womens Big Bash League",
+      "sport": "Cricket",
+      "startUtc": "2026-12-05T08:20:00Z",
+      "teamA": "Perth Scorchers Women",
+      "teamB": "Sydney Sixers Women"
+    },
+    {
       "channel": "",
       "channels": [],
       "flagA": "",
@@ -517,22 +532,6 @@
       "teamB": "Ipswich Town"
     },
     {
-      "channel": "Star Sports Select 1",
-      "channels": [
-        "Star Sports Select 1",
-        "TNT Sport 1",
-        "Bein Sports 1"
-      ],
-      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "id": "manchester-united-coventry-city-2026-12-05",
-      "league": "English Premier League",
-      "sport": "Football",
-      "startUtc": "2026-12-05T15:00:00Z",
-      "teamA": "Manchester United",
-      "teamB": "Coventry City"
-    },
-    {
       "channel": "",
       "channels": [],
       "flagA": "",
@@ -659,6 +658,22 @@
       "startUtc": "2026-12-05T16:15:00Z",
       "teamA": "Lille OSC",
       "teamB": "AJ Auxerre"
+    },
+    {
+      "channel": "Star Sports Select 1",
+      "channels": [
+        "Star Sports Select 1",
+        "TNT Sport 1",
+        "Bein Sports 1"
+      ],
+      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "id": "manchester-united-coventry-city-2026-12-05",
+      "league": "English Premier League",
+      "sport": "Football",
+      "startUtc": "2026-12-05T16:35:00Z",
+      "teamA": "Manchester United",
+      "teamB": "Coventry City"
     },
     {
       "channel": "Bein Sports 1",
@@ -1798,5 +1813,5 @@
     }
   ],
   "generator": "BDlivetv Events Bot",
-  "updatedAt": "2026-12-05T15:11:52Z"
+  "updatedAt": "2026-12-05T23:53:18Z"
 }
