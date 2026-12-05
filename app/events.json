@@ -1632,6 +1632,18 @@
       "teamB": "Sharjah Warriorz"
     },
     {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/ii0fu01566053253.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/11v54c1659096848.png",
+      "id": "vvv-venlo-rkc-waalwijk-2026-12-08",
+      "league": "Dutch Eerste Divisie",
+      "sport": "Football",
+      "startUtc": "2026-12-08T17:45:00Z",
+      "teamA": "VVV-Venlo",
+      "teamB": "RKC Waalwijk"
+    },
+    {
       "channel": "Sony Ten Sports 1 HD",
       "channels": [
         "Sony Ten Sports 1 HD",
@@ -1783,20 +1795,8 @@
       "startUtc": "2026-12-08T20:00:00Z",
       "teamA": "Napoli",
       "teamB": "Club Brugge"
-    },
-    {
-      "channel": "",
-      "channels": [],
-      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/yutyxs1467459956.png",
-      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/advjg71780068902.png",
-      "id": "west-ham-united-middlesbrough-2026-12-08",
-      "league": "English League Championship",
-      "sport": "Football",
-      "startUtc": "2026-12-08T20:00:00Z",
-      "teamA": "West Ham United",
-      "teamB": "Middlesbrough"
     }
   ],
   "generator": "BDlivetv Events Bot",
-  "updatedAt": "2026-12-05T05:18:42Z"
+  "updatedAt": "2026-12-05T15:11:52Z"
 }
