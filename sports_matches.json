@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-05T17:38:02Z",
+  "updatedAt": "2026-12-05T23:39:26Z",
   "count": 67,
   "matches": [
     {
@@ -197,7 +197,7 @@
     },
     {
       "id": 559606,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "startTime": "2026-12-05T16:15:00Z",
       "homeTeam": "Lille OSC",
@@ -205,7 +205,7 @@
     },
     {
       "id": 560673,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "startTime": "2026-12-05T16:35:00Z",
       "homeTeam": "Manchester United FC",
@@ -213,7 +213,7 @@
     },
     {
       "id": 558501,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Serie A",
       "startTime": "2026-12-05T17:00:00Z",
       "homeTeam": "Frosinone Calcio",
@@ -221,7 +221,7 @@
     },
     {
       "id": 565878,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Bundesliga",
       "startTime": "2026-12-05T17:30:00Z",
       "homeTeam": "Eintracht Frankfurt",
@@ -229,7 +229,7 @@
     },
     {
       "id": 560680,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "startTime": "2026-12-05T17:30:00Z",
       "homeTeam": "Nottingham Forest FC",
@@ -237,7 +237,7 @@
     },
     {
       "id": 564776,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "startTime": "2026-12-05T17:30:00Z",
       "homeTeam": "Villarreal CF",
@@ -245,7 +245,7 @@
     },
     {
       "id": 558817,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Eredivisie",
       "startTime": "2026-12-05T17:45:00Z",
       "homeTeam": "Sparta Rotterdam",
@@ -253,7 +253,7 @@
     },
     {
       "id": 567368,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "startTime": "2026-12-05T18:00:00Z",
       "homeTeam": "CD Santa Clara",
@@ -261,7 +261,7 @@
     },
     {
       "id": 558814,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Eredivisie",
       "startTime": "2026-12-05T19:00:00Z",
       "homeTeam": "AZ",
@@ -269,7 +269,7 @@
     },
     {
       "id": 559610,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "startTime": "2026-12-05T19:45:00Z",
       "homeTeam": "RC Strasbourg Alsace",
@@ -277,7 +277,7 @@
     },
     {
       "id": 559605,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "startTime": "2026-12-05T19:45:00Z",
       "homeTeam": "Racing Club de Lens",
@@ -285,7 +285,7 @@
     },
     {
       "id": 558508,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "startTime": "2026-12-05T19:45:00Z",
       "homeTeam": "SSC Napoli",
@@ -293,7 +293,7 @@
     },
     {
       "id": 559604,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "startTime": "2026-12-05T19:45:00Z",
       "homeTeam": "AS Monaco FC",
@@ -301,7 +301,7 @@
     },
     {
       "id": 559611,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "startTime": "2026-12-05T19:45:00Z",
       "homeTeam": "Paris FC",
@@ -309,7 +309,7 @@
     },
     {
       "id": 560677,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Premier League",
       "startTime": "2026-12-05T20:00:00Z",
       "homeTeam": "Brentford FC",
@@ -317,7 +317,7 @@
     },
     {
       "id": 564773,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "startTime": "2026-12-05T20:00:00Z",
       "homeTeam": "FC Barcelona",
@@ -325,7 +325,7 @@
     },
     {
       "id": 558813,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Eredivisie",
       "startTime": "2026-12-05T20:00:00Z",
       "homeTeam": "Fortuna Sittard",
@@ -333,7 +333,7 @@
     },
     {
       "id": 567372,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "startTime": "2026-12-05T20:30:00Z",
       "homeTeam": "Sporting Clube de Braga",
