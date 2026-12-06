@@ -1,11 +1,19 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-06T05:03:34Z",
+  "updatedAt": "2026-12-06T14:57:24Z",
   "count": 29,
   "matches": [
     {
+      "id": 558810,
+      "status": "POSTPONED",
+      "competition": "Eredivisie",
+      "startTime": "2026-12-06T00:00:00Z",
+      "homeTeam": "ADO Den Haag",
+      "awayTeam": "SBV Excelsior"
+    },
+    {
       "id": 558815,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Eredivisie",
       "startTime": "2026-12-06T11:15:00Z",
       "homeTeam": "SC Heerenveen",
@@ -13,7 +21,7 @@
     },
     {
       "id": 558499,
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "startTime": "2026-12-06T11:30:00Z",
       "homeTeam": "Genoa CFC",
@@ -21,7 +29,7 @@
     },
     {
       "id": 561987,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": "Championship",
       "startTime": "2026-12-06T12:00:00Z",
       "homeTeam": "Burnley FC",
@@ -29,7 +37,7 @@
     },
     {
       "id": 564768,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Primera Division",
       "startTime": "2026-12-06T13:00:00Z",
       "homeTeam": "CA Osasuna",
@@ -37,7 +45,7 @@
     },
     {
       "id": 558811,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Eredivisie",
       "startTime": "2026-12-06T13:30:00Z",
       "homeTeam": "AFC Ajax",
@@ -45,15 +53,23 @@
     },
     {
       "id": 558818,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Eredivisie",
       "startTime": "2026-12-06T13:30:00Z",
       "homeTeam": "Go Ahead Eagles",
       "awayTeam": "FC Twente '65"
     },
     {
+      "id": 560675,
+      "status": "IN_PLAY",
+      "competition": "Premier League",
+      "startTime": "2026-12-06T14:00:00Z",
+      "homeTeam": "Newcastle United FC",
+      "awayTeam": "Sunderland AFC"
+    },
+    {
       "id": 559603,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Ligue 1",
       "startTime": "2026-12-06T14:00:00Z",
       "homeTeam": "ES Troyes AC",
@@ -61,7 +77,7 @@
     },
     {
       "id": 558504,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Serie A",
       "startTime": "2026-12-06T14:00:00Z",
       "homeTeam": "SS Lazio",
@@ -69,19 +85,11 @@
     },
     {
       "id": 560681,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "startTime": "2026-12-06T14:00:00Z",
       "homeTeam": "Everton FC",
       "awayTeam": "Fulham FC"
-    },
-    {
-      "id": 560675,
-      "status": "TIMED",
-      "competition": "Premier League",
-      "startTime": "2026-12-06T14:00:00Z",
-      "homeTeam": "Newcastle United FC",
-      "awayTeam": "Sunderland AFC"
     },
     {
       "id": 565876,
@@ -100,14 +108,6 @@
       "awayTeam": "Real Madrid CF"
     },
     {
-      "id": 567366,
-      "status": "TIMED",
-      "competition": "Primeira Liga",
-      "startTime": "2026-12-06T15:30:00Z",
-      "homeTeam": "CF Estrela da Amadora",
-      "awayTeam": "Gil Vicente FC"
-    },
-    {
       "id": 567371,
       "status": "TIMED",
       "competition": "Primeira Liga",
@@ -116,12 +116,12 @@
       "awayTeam": "Casa Pia AC"
     },
     {
-      "id": 558810,
+      "id": 567366,
       "status": "TIMED",
-      "competition": "Eredivisie",
-      "startTime": "2026-12-06T15:45:00Z",
-      "homeTeam": "ADO Den Haag",
-      "awayTeam": "SBV Excelsior"
+      "competition": "Primeira Liga",
+      "startTime": "2026-12-06T15:30:00Z",
+      "homeTeam": "CF Estrela da Amadora",
+      "awayTeam": "Gil Vicente FC"
     },
     {
       "id": 559608,
