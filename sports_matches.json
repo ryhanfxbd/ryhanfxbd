@@ -1,208 +1,8 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-06T22:15:29Z",
-  "count": 29,
+  "updatedAt": "2026-12-07T03:54:57Z",
+  "count": 21,
   "matches": [
-    {
-      "id": 558810,
-      "status": "POSTPONED",
-      "competition": "Eredivisie",
-      "startTime": "2026-12-06T00:00:00Z",
-      "homeTeam": "ADO Den Haag",
-      "awayTeam": "SBV Excelsior"
-    },
-    {
-      "id": 558815,
-      "status": "FINISHED",
-      "competition": "Eredivisie",
-      "startTime": "2026-12-06T11:15:00Z",
-      "homeTeam": "SC Heerenveen",
-      "awayTeam": "SC Cambuur-Leeuwarden"
-    },
-    {
-      "id": 558499,
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "startTime": "2026-12-06T11:30:00Z",
-      "homeTeam": "Genoa CFC",
-      "awayTeam": "Torino FC"
-    },
-    {
-      "id": 561987,
-      "status": "FINISHED",
-      "competition": "Championship",
-      "startTime": "2026-12-06T12:00:00Z",
-      "homeTeam": "Burnley FC",
-      "awayTeam": "Preston North End FC"
-    },
-    {
-      "id": 564768,
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "startTime": "2026-12-06T13:00:00Z",
-      "homeTeam": "CA Osasuna",
-      "awayTeam": "Elche CF"
-    },
-    {
-      "id": 558811,
-      "status": "FINISHED",
-      "competition": "Eredivisie",
-      "startTime": "2026-12-06T13:30:00Z",
-      "homeTeam": "AFC Ajax",
-      "awayTeam": "FC Utrecht"
-    },
-    {
-      "id": 558818,
-      "status": "FINISHED",
-      "competition": "Eredivisie",
-      "startTime": "2026-12-06T13:30:00Z",
-      "homeTeam": "Go Ahead Eagles",
-      "awayTeam": "FC Twente '65"
-    },
-    {
-      "id": 560675,
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "startTime": "2026-12-06T14:00:00Z",
-      "homeTeam": "Newcastle United FC",
-      "awayTeam": "Sunderland AFC"
-    },
-    {
-      "id": 560681,
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "startTime": "2026-12-06T14:00:00Z",
-      "homeTeam": "Everton FC",
-      "awayTeam": "Fulham FC"
-    },
-    {
-      "id": 559603,
-      "status": "FINISHED",
-      "competition": "Ligue 1",
-      "startTime": "2026-12-06T14:00:00Z",
-      "homeTeam": "ES Troyes AC",
-      "awayTeam": "Olympique Lyonnais"
-    },
-    {
-      "id": 558504,
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "startTime": "2026-12-06T14:00:00Z",
-      "homeTeam": "SS Lazio",
-      "awayTeam": "Atalanta BC"
-    },
-    {
-      "id": 565876,
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "startTime": "2026-12-06T14:30:00Z",
-      "homeTeam": "FC Schalke 04",
-      "awayTeam": "Borussia Dortmund"
-    },
-    {
-      "id": 564775,
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "startTime": "2026-12-06T15:15:00Z",
-      "homeTeam": "Athletic Club",
-      "awayTeam": "Real Madrid CF"
-    },
-    {
-      "id": 567371,
-      "status": "FINISHED",
-      "competition": "Primeira Liga",
-      "startTime": "2026-12-06T15:30:00Z",
-      "homeTeam": "Rio Ave FC",
-      "awayTeam": "Casa Pia AC"
-    },
-    {
-      "id": 567366,
-      "status": "FINISHED",
-      "competition": "Primeira Liga",
-      "startTime": "2026-12-06T15:30:00Z",
-      "homeTeam": "CF Estrela da Amadora",
-      "awayTeam": "Gil Vicente FC"
-    },
-    {
-      "id": 559608,
-      "status": "FINISHED",
-      "competition": "Ligue 1",
-      "startTime": "2026-12-06T16:15:00Z",
-      "homeTeam": "Stade Rennais FC 1901",
-      "awayTeam": "Stade Brestois 29"
-    },
-    {
-      "id": 565880,
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "startTime": "2026-12-06T16:30:00Z",
-      "homeTeam": "SV 07 Elversberg",
-      "awayTeam": "VfB Stuttgart"
-    },
-    {
-      "id": 560672,
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "startTime": "2026-12-06T16:30:00Z",
-      "homeTeam": "Tottenham Hotspur FC",
-      "awayTeam": "Arsenal FC"
-    },
-    {
-      "id": 558500,
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "startTime": "2026-12-06T17:00:00Z",
-      "homeTeam": "Juventus FC",
-      "awayTeam": "Udinese Calcio"
-    },
-    {
-      "id": 564774,
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "startTime": "2026-12-06T17:30:00Z",
-      "homeTeam": "Getafe CF",
-      "awayTeam": "Valencia CF"
-    },
-    {
-      "id": 567370,
-      "status": "FINISHED",
-      "competition": "Primeira Liga",
-      "startTime": "2026-12-06T18:00:00Z",
-      "homeTeam": "GD Estoril Praia",
-      "awayTeam": "Vitória SC"
-    },
-    {
-      "id": 558505,
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "startTime": "2026-12-06T19:45:00Z",
-      "homeTeam": "AC Milan",
-      "awayTeam": "Parma Calcio 1913"
-    },
-    {
-      "id": 559607,
-      "status": "FINISHED",
-      "competition": "Ligue 1",
-      "startTime": "2026-12-06T19:45:00Z",
-      "homeTeam": "Olympique de Marseille",
-      "awayTeam": "OGC Nice"
-    },
-    {
-      "id": 564771,
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "startTime": "2026-12-06T20:00:00Z",
-      "homeTeam": "Club Atlético de Madrid",
-      "awayTeam": "Real Betis Balompié"
-    },
-    {
-      "id": 567373,
-      "status": "IN_PLAY",
-      "competition": "Primeira Liga",
-      "startTime": "2026-12-06T20:30:00Z",
-      "homeTeam": "FC Famalicão",
-      "awayTeam": "Académico de Viseu FC"
-    },
     {
       "id": 558506,
       "status": "TIMED",
@@ -234,6 +34,142 @@
       "startTime": "2026-12-07T20:15:00Z",
       "homeTeam": "FC Alverca",
       "awayTeam": "Moreirense FC"
+    },
+    {
+      "id": 575414,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-08T17:45:00Z",
+      "homeTeam": "Viking FK",
+      "awayTeam": "Feyenoord Rotterdam"
+    },
+    {
+      "id": 575413,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-08T17:45:00Z",
+      "homeTeam": "Villarreal CF",
+      "awayTeam": "Sabah FK"
+    },
+    {
+      "id": 561993,
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "startTime": "2026-12-08T19:45:00Z",
+      "homeTeam": "Millwall FC",
+      "awayTeam": "Sheffield United FC"
+    },
+    {
+      "id": 561995,
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "startTime": "2026-12-08T19:45:00Z",
+      "homeTeam": "Queens Park Rangers FC",
+      "awayTeam": "Wolverhampton Wanderers FC"
+    },
+    {
+      "id": 561991,
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "startTime": "2026-12-08T19:45:00Z",
+      "homeTeam": "West Bromwich Albion FC",
+      "awayTeam": "Cardiff City FC"
+    },
+    {
+      "id": 561994,
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "startTime": "2026-12-08T19:45:00Z",
+      "homeTeam": "Swansea City AFC",
+      "awayTeam": "Bolton Wanderers FC"
+    },
+    {
+      "id": 561990,
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "startTime": "2026-12-08T19:45:00Z",
+      "homeTeam": "Blackburn Rovers FC",
+      "awayTeam": "Norwich City FC"
+    },
+    {
+      "id": 561992,
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "startTime": "2026-12-08T19:45:00Z",
+      "homeTeam": "Wrexham AFC",
+      "awayTeam": "Charlton Athletic FC"
+    },
+    {
+      "id": 575418,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-08T20:00:00Z",
+      "homeTeam": "SSC Napoli",
+      "awayTeam": "Club Brugge KV"
+    },
+    {
+      "id": 561989,
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "startTime": "2026-12-08T20:00:00Z",
+      "homeTeam": "West Ham United FC",
+      "awayTeam": "Middlesbrough FC"
+    },
+    {
+      "id": 575420,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-08T20:00:00Z",
+      "homeTeam": "Manchester United FC",
+      "awayTeam": "RB Leipzig"
+    },
+    {
+      "id": 575416,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-08T20:00:00Z",
+      "homeTeam": "Aston Villa FC",
+      "awayTeam": "Paris Saint-Germain FC"
+    },
+    {
+      "id": 575417,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-08T20:00:00Z",
+      "homeTeam": "FC Bayern München",
+      "awayTeam": "SK Slavia Praha"
+    },
+    {
+      "id": 575419,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-08T20:00:00Z",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Sporting Clube de Portugal"
+    },
+    {
+      "id": 575415,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-08T20:00:00Z",
+      "homeTeam": "FC Barcelona",
+      "awayTeam": "Manchester City FC"
+    },
+    {
+      "id": 561996,
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "startTime": "2026-12-08T20:00:00Z",
+      "homeTeam": "Birmingham City FC",
+      "awayTeam": "Watford FC"
+    },
+    {
+      "id": 575421,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-08T20:00:00Z",
+      "homeTeam": "PAE AEK",
+      "awayTeam": "Galatasaray SK"
     }
   ]
 }
