@@ -1094,14 +1094,14 @@
     {
       "channel": "",
       "channels": [],
-      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/3n4x051751911916.png",
-      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/mzl09a1691150392.png",
-      "id": "borac-1926-cacak-dubocica-2026-12-10",
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/p462sy1595000279.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/oevgdv1578920600.png",
+      "id": "metalac-gornji-milanovac-vozdovac-2026-12-10",
       "league": "Serbian Prva Liga",
       "sport": "Football",
       "startUtc": "2026-12-10T12:00:00Z",
-      "teamA": "Borac 1926 Čačak",
-      "teamB": "Dubočica"
+      "teamA": "Metalac Gornji Milanovac",
+      "teamB": "Voždovac"
     },
     {
       "channel": "",
@@ -1147,5 +1147,5 @@
     }
   ],
   "generator": "BDlivetv Events Bot",
-  "updatedAt": "2026-12-07T05:16:37Z"
+  "updatedAt": "2026-12-07T18:05:05Z"
 }
