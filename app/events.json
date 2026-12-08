@@ -488,6 +488,18 @@
     {
       "channel": "",
       "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/61ii8h1661354521.png",
+      "id": "kuching-city-borneo-samarinda-2026-12-09",
+      "league": "ASEAN Club Championship",
+      "sport": "Football",
+      "startUtc": "2026-12-09T11:30:00Z",
+      "teamA": "Kuching City",
+      "teamB": "Borneo Samarinda"
+    },
+    {
+      "channel": "",
+      "channels": [],
       "flagA": "https://r2.thesportsdb.com/images/media/team/badge/kfpndj1583167068.png",
       "flagB": "https://r2.thesportsdb.com/images/media/team/badge/wm5cnk1755751880.png",
       "id": "tampines-rovers-cong-an-ho-chi-minh-city-2026-12-09",
@@ -496,18 +508,6 @@
       "startUtc": "2026-12-09T11:30:00Z",
       "teamA": "Tampines Rovers",
       "teamB": "Công An Hồ Chí Minh City"
-    },
-    {
-      "channel": "",
-      "channels": [],
-      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png",
-      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/61ii8h1661354521.png",
-      "id": "kuching-city-borneo-samarinda-2026-12-09",
-      "league": "ASEAN Club Championship",
-      "sport": "Football",
-      "startUtc": "2026-12-09T13:00:00Z",
-      "teamA": "Kuching City",
-      "teamB": "Borneo Samarinda"
     },
     {
       "channel": "",
@@ -1049,5 +1049,5 @@
     }
   ],
   "generator": "BDlivetv Events Bot",
-  "updatedAt": "2026-12-08T06:10:42Z"
+  "updatedAt": "2026-12-08T17:44:37Z"
 }
