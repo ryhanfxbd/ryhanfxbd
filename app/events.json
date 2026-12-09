@@ -218,6 +218,36 @@
       "teamB": "New Zealand"
     },
     {
+      "channel": "FIFA+ Italy",
+      "channels": [
+        "FIFA+ Italy",
+        "Inter TV (Italy)"
+      ],
+      "flagA": "🇨🇦",
+      "flagB": "🇮🇹",
+      "freeUrls": [
+        "https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8"
+      ],
+      "id": "canada-italy-2026-12-09",
+      "league": "Canada vs Italy",
+      "sport": "Cricket",
+      "startUtc": "2026-12-09T03:15:00Z",
+      "teamA": "Canada",
+      "teamB": "Italy"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/441dww1590070962.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/hbngx21617289707.png",
+      "id": "renofa-yamaguchi-roasso-kumamoto-2026-12-09",
+      "league": "Japanese J3 League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T09:00:00Z",
+      "teamA": "Renofa Yamaguchi",
+      "teamB": "Roasso Kumamoto"
+    },
+    {
       "channel": "",
       "channels": [],
       "flagA": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png",
@@ -256,6 +286,70 @@
     {
       "channel": "",
       "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/kijo451579035930.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/0o6dwd1579035978.png",
+      "id": "ael-limassol-enosis-neon-paralimni-2026-12-09",
+      "league": "Cypriot Cup",
+      "sport": "Football",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "teamA": "AEL Limassol",
+      "teamB": "Enosis Neon Paralimni"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/e0d1cf1783013166.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/l2728s1641561085.png",
+      "id": "deportivo-de-la-coruna-women-real-sociedad-femenino-2026-12-09",
+      "league": "Spanish Liga F",
+      "sport": "Football",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "teamA": "Deportivo de La Coruña Women",
+      "teamB": "Real Sociedad Femenino"
+    },
+    {
+      "channel": "Bein Sports 1",
+      "channels": [
+        "Bein Sports 1",
+        "beIN SPORTS",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/2anp1z1782187546.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/9phgwv1589210412.png",
+      "id": "mixco-municipal-2026-12-09",
+      "league": "Guatemala Liga Nacional",
+      "sport": "Football",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "teamA": "Mixco",
+      "teamB": "Municipal"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/vsqwqp1473538105.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/y64wy91523913186.png",
+      "id": "palmeiras-toluca-2026-12-09",
+      "league": "FIFA Intercontinental Cup",
+      "sport": "Football",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "teamA": "Palmeiras",
+      "teamB": "Toluca"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/t7wx8k1788969212.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/k5c4ya1788970962.png",
+      "id": "stabk-youth-hjk-helsinki-youth-2026-12-09",
+      "league": "UEFA Youth League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "teamA": "Stabæk Youth",
+      "teamB": "HJK Helsinki Youth"
+    },
+    {
+      "channel": "",
+      "channels": [],
       "flagA": "https://r2.thesportsdb.com/images/media/team/badge/jgxq3z1565903948.png",
       "flagB": "https://r2.thesportsdb.com/images/media/team/badge/kckpa11579467122.png",
       "id": "sutjeska-buducnost-podgorica-2026-12-09",
@@ -266,6 +360,42 @@
       "teamB": "Budućnost Podgorica"
     },
     {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/3sshac1674458314.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/j647791674457883.png",
+      "id": "ura-bul-jinja-2026-12-09",
+      "league": "Ugandan Premier League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T17:00:00Z",
+      "teamA": "URA",
+      "teamB": "BUL Jinja"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/1hkbtn1693029092.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/3c07ob1774579037.png",
+      "id": "al-zawraa-qatar-sc-2026-12-09",
+      "league": "GFF Gulf Club Champions League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T17:30:00Z",
+      "teamA": "Al-Zawraa",
+      "teamB": "Qatar SC"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/xcb9e71784744424.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/mhng2d1784744401.png",
+      "id": "amazulu-milford-2026-12-09",
+      "league": "South African Premier Soccer League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T17:30:00Z",
+      "teamA": "Amazulu",
+      "teamB": "Milford"
+    },
+    {
       "channel": "Sony Ten Sports 1 HD",
       "channels": [
         "Sony Ten Sports 1 HD",
@@ -273,8 +403,8 @@
         "Bein Sports 1",
         "beIN SPORTS XTRA"
       ],
-      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png",
       "id": "real-betis-como-2026-12-09",
       "league": "UEFA Champions League",
       "sport": "Football",
@@ -307,8 +437,8 @@
         "Bein Sports 1",
         "beIN SPORTS XTRA"
       ],
-      "flagA": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
-      "flagB": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/uzkg701781199823.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/sqrxsr1421791799.png",
       "id": "slovan-bratislava-shakhtar-donetsk-2026-12-09",
       "league": "UEFA Champions League",
       "sport": "Football",
@@ -332,6 +462,178 @@
       "startUtc": "2026-12-09T17:45:00Z",
       "teamA": "ŠK Slovan Bratislava",
       "teamB": "FK Shakhtar Donetsk"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/u0n6zk1735014201.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/gb0kic1735925038.png",
+      "id": "atletico-bembibre-jupiter-leones-2026-12-09",
+      "league": "Spanish Tercera Federación Group 8",
+      "sport": "Football",
+      "startUtc": "2026-12-09T18:00:00Z",
+      "teamA": "Atlético Bembibre",
+      "teamB": "Júpiter Leonés"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/n2g9mp1641560234.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/w8j6th1784540525.png",
+      "id": "eibar-women-logrono-united-2026-12-09",
+      "league": "Spanish Liga F",
+      "sport": "Football",
+      "startUtc": "2026-12-09T18:00:00Z",
+      "teamA": "Eibar Women",
+      "teamB": "Logroño United"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/p6camf1593457737.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/swsu5p1579724964.png",
+      "id": "hellas-verona-avellino-2026-12-09",
+      "league": "Italian Serie B",
+      "sport": "Football",
+      "startUtc": "2026-12-09T18:00:00Z",
+      "teamA": "Hellas Verona",
+      "teamB": "Avellino"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/cbu6qr1782014187.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/81zvx41783533499.png",
+      "id": "kge-women-fc-copenhagen-women-2026-12-09",
+      "league": "Denmark A-Liga",
+      "sport": "Football",
+      "startUtc": "2026-12-09T18:00:00Z",
+      "teamA": "Køge Women",
+      "teamB": "FC Copenhagen Women"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
+      "id": "modern-sport-el-qanah-2026-12-09",
+      "league": "Egyptian Premier League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T18:00:00Z",
+      "teamA": "Modern Sport",
+      "teamB": "El Qanah"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/9biavu1628558288.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/389abn1784825771.png",
+      "id": "nordsjlland-women-brndby-women-2026-12-09",
+      "league": "Denmark A-Liga",
+      "sport": "Football",
+      "startUtc": "2026-12-09T18:00:00Z",
+      "teamA": "Nordsjælland Women",
+      "teamB": "Brøndby Women"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
+      "id": "zamalek-al-masry-2026-12-09",
+      "league": "Egyptian Premier League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T18:00:00Z",
+      "teamA": "Zamalek",
+      "teamB": "Al Masry"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/sb6qgh1579724928.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/9l00zr1677256723.png",
+      "id": "arezzo-cesena-2026-12-09",
+      "league": "Italian Serie B",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:00:00Z",
+      "teamA": "Arezzo",
+      "teamB": "Cesena"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/bcpfwg1751837534.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/micxvx1513257944.png",
+      "id": "atert-bissen-differdange-03-2026-12-09",
+      "league": "Luxembourg National Division",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:00:00Z",
+      "teamA": "Atert Bissen",
+      "teamB": "Differdange 03"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/byrc5e1691995858.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/7a47mm1792952112.png",
+      "id": "catanzaro-virtus-entella-2026-12-09",
+      "league": "Italian Serie B",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:00:00Z",
+      "teamA": "Catanzaro",
+      "teamB": "Virtus Entella"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/c1ie6b1622561483.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/8fico41579725098.png",
+      "id": "empoli-sudtirol-2026-12-09",
+      "league": "Italian Serie B",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:00:00Z",
+      "teamA": "Empoli",
+      "teamB": "Südtirol"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/zi1tb01579708939.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/6ng2vy1579708291.png",
+      "id": "palermo-cremonese-2026-12-09",
+      "league": "Italian Serie B",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:00:00Z",
+      "teamA": "Palermo",
+      "teamB": "Cremonese"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/wod5cj1689630278.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/p14ltc1779778820.png",
+      "id": "plymouth-argyle-peterborough-united-2026-12-09",
+      "league": "EFL Trophy",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:00:00Z",
+      "teamA": "Plymouth Argyle",
+      "teamB": "Peterborough United"
+    },
+    {
+      "channel": "Bein Sports 1",
+      "channels": [
+        "Bein Sports 1",
+        "beIN SPORTS",
+        "beIN SPORTS XTRA"
+      ],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/nzhu941655595465.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png",
+      "id": "rayo-vallecano-athletic-bilbao-2026-12-09",
+      "league": "Spanish La Liga",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:00:00Z",
+      "teamA": "Rayo Vallecano",
+      "teamB": "Athletic Bilbao"
     },
     {
       "channel": "Bein Sports 1",
@@ -364,10 +666,58 @@
     {
       "channel": "",
       "channels": [],
-      "flagA": "",
-      "flagB": "",
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/l0ir711641561238.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/xecwzu1685869518.png",
+      "id": "sevilla-women-granada-femenino-2026-12-09",
+      "league": "Spanish Liga F",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:00:00Z",
+      "teamA": "Sevilla Women",
+      "teamB": "Granada Femenino"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/bbh2qc1788970563.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/66qf491788971588.png",
+      "id": "st-patrick-s-athletic-youth-flora-tallinn-youth-2026-12-09",
+      "league": "UEFA Youth League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:30:00Z",
+      "teamA": "St Patrick's Athletic Youth",
+      "teamB": "Flora Tallinn Youth"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/6ubn501512067488.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/7j70n31603398291.png",
+      "id": "barrow-tamworth-2026-12-09",
+      "league": "English National League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:45:00Z",
+      "teamA": "Barrow",
+      "teamB": "Tamworth"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/bs230v1656065244.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/88cp6y1697348957.png",
+      "id": "cosmos-la-fiorita-2026-12-09",
+      "league": "San Marino Coppa Titano",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:45:00Z",
+      "teamA": "Cosmos",
+      "teamB": "La Fiorita"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/jioo4z1557155744.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/0ejxwz1601721013.png",
       "id": "derby-county-bristol-city-2026-12-09",
-      "league": "Championship",
+      "league": "English League Championship",
       "sport": "Football",
       "startUtc": "2026-12-09T19:45:00Z",
       "teamA": "Derby County",
@@ -376,10 +726,34 @@
     {
       "channel": "",
       "channels": [],
-      "flagA": "",
-      "flagB": "",
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/maxonw1486738829.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/ujf9wb1796789994.png",
+      "id": "gateshead-halifax-town-2026-12-09",
+      "league": "English National League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:45:00Z",
+      "teamA": "Gateshead",
+      "teamB": "Halifax Town"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/xvziqc1747283834.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/cebg3b1747283729.png",
+      "id": "holywell-town-llandudno-2026-12-09",
+      "league": "Welsh Cymru Premier",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:45:00Z",
+      "teamA": "Holywell Town",
+      "teamB": "Llandudno"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/x46tji1719860130.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png",
       "id": "lincoln-city-stoke-city-2026-12-09",
-      "league": "Championship",
+      "league": "English League Championship",
       "sport": "Football",
       "startUtc": "2026-12-09T19:45:00Z",
       "teamA": "Lincoln City",
@@ -388,14 +762,62 @@
     {
       "channel": "",
       "channels": [],
-      "flagA": "",
-      "flagB": "",
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/hwlfd81697348499.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/4okh511625317060.png",
+      "id": "pennarossa-tre-penne-2026-12-09",
+      "league": "San Marino Coppa Titano",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:45:00Z",
+      "teamA": "Pennarossa",
+      "teamB": "Tre Penne"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/wqtwvw1448811512.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/j13pfe1601726274.png",
       "id": "preston-north-end-portsmouth-2026-12-09",
-      "league": "Championship",
+      "league": "English League Championship",
       "sport": "Football",
       "startUtc": "2026-12-09T19:45:00Z",
       "teamA": "Preston North End",
       "teamB": "Portsmouth"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/ljf0ce1685771026.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/3906561703176936.png",
+      "id": "scunthorpe-united-afc-fylde-2026-12-09",
+      "league": "English National League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:45:00Z",
+      "teamA": "Scunthorpe United",
+      "teamB": "AFC Fylde"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/2c3exd1717398070.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/stfgt71697348785.png",
+      "id": "virtus-folgore-2026-12-09",
+      "league": "San Marino Coppa Titano",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:45:00Z",
+      "teamA": "Virtus",
+      "teamB": "Folgore"
+    },
+    {
+      "channel": "",
+      "channels": [],
+      "flagA": "https://r2.thesportsdb.com/images/media/team/badge/gtnmbz1716916577.png",
+      "flagB": "https://r2.thesportsdb.com/images/media/team/badge/hqy3vu1510314795.png",
+      "id": "yeovil-town-wealdstone-2026-12-09",
+      "league": "English National League",
+      "sport": "Football",
+      "startUtc": "2026-12-09T19:45:00Z",
+      "teamA": "Yeovil Town",
+      "teamB": "Wealdstone"
     },
     {
       "channel": "Sony Ten Sports 1 HD",
@@ -1174,5 +1596,5 @@
     }
   ],
   "generator": "BDlivetv Events Bot",
-  "updatedAt": "2026-12-09T03:19:45Z"
+  "updatedAt": "2026-12-09T19:53:49Z"
 }
