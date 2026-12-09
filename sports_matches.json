@@ -1,16 +1,8 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-09T01:32:59Z",
+  "updatedAt": "2026-12-09T13:58:53Z",
   "count": 14,
   "matches": [
-    {
-      "id": 575423,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T17:45:00Z",
-      "homeTeam": "ŠK Slovan Bratislava",
-      "awayTeam": "FK Shakhtar Donetsk"
-    },
     {
       "id": 575422,
       "status": "TIMED",
@@ -20,20 +12,20 @@
       "awayTeam": "Como 1907"
     },
     {
+      "id": 575423,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-09T17:45:00Z",
+      "homeTeam": "ŠK Slovan Bratislava",
+      "awayTeam": "FK Shakhtar Donetsk"
+    },
+    {
       "id": 564698,
       "status": "TIMED",
       "competition": "Primera Division",
       "startTime": "2026-12-09T19:00:00Z",
       "homeTeam": "Rayo Vallecano de Madrid",
       "awayTeam": "Athletic Club"
-    },
-    {
-      "id": 561999,
-      "status": "SCHEDULED",
-      "competition": "Championship",
-      "startTime": "2026-12-09T19:45:00Z",
-      "homeTeam": "Lincoln City FC",
-      "awayTeam": "Stoke City FC"
     },
     {
       "id": 561998,
@@ -50,6 +42,38 @@
       "startTime": "2026-12-09T19:45:00Z",
       "homeTeam": "Derby County FC",
       "awayTeam": "Bristol City FC"
+    },
+    {
+      "id": 561999,
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "startTime": "2026-12-09T19:45:00Z",
+      "homeTeam": "Lincoln City FC",
+      "awayTeam": "Stoke City FC"
+    },
+    {
+      "id": 575317,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-09T20:00:00Z",
+      "homeTeam": "LASK Linz",
+      "awayTeam": "Fenerbahçe SK"
+    },
+    {
+      "id": 575286,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-09T20:00:00Z",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "FC Internazionale Milano"
+    },
+    {
+      "id": 575295,
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "startTime": "2026-12-09T20:00:00Z",
+      "homeTeam": "Liverpool FC",
+      "awayTeam": "FC Porto"
     },
     {
       "id": 575280,
@@ -90,30 +114,6 @@
       "startTime": "2026-12-09T20:00:00Z",
       "homeTeam": "Racing Club de Lens",
       "awayTeam": "FK Bodø/Glimt"
-    },
-    {
-      "id": 575317,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "LASK Linz",
-      "awayTeam": "Fenerbahçe SK"
-    },
-    {
-      "id": 575286,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "Borussia Dortmund",
-      "awayTeam": "FC Internazionale Milano"
-    },
-    {
-      "id": 575295,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "Liverpool FC",
-      "awayTeam": "FC Porto"
     }
   ]
 }
