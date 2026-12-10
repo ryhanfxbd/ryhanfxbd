@@ -1,119 +1,55 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-09T13:58:53Z",
-  "count": 14,
+  "updatedAt": "2026-12-10T04:56:14Z",
+  "count": 6,
   "matches": [
     {
-      "id": 575422,
+      "id": 565888,
       "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T17:45:00Z",
-      "homeTeam": "Real Betis Balompié",
-      "awayTeam": "Como 1907"
+      "competition": "Bundesliga",
+      "startTime": "2026-12-11T19:30:00Z",
+      "homeTeam": "Hamburger SV",
+      "awayTeam": "FC Schalke 04"
     },
     {
-      "id": 575423,
+      "id": 559602,
       "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T17:45:00Z",
-      "homeTeam": "ŠK Slovan Bratislava",
-      "awayTeam": "FK Shakhtar Donetsk"
+      "competition": "Ligue 1",
+      "startTime": "2026-12-11T19:45:00Z",
+      "homeTeam": "AJ Auxerre",
+      "awayTeam": "Toulouse FC"
     },
     {
-      "id": 564698,
+      "id": 558491,
+      "status": "TIMED",
+      "competition": "Serie A",
+      "startTime": "2026-12-11T19:45:00Z",
+      "homeTeam": "Udinese Calcio",
+      "awayTeam": "Frosinone Calcio"
+    },
+    {
+      "id": 564783,
       "status": "TIMED",
       "competition": "Primera Division",
-      "startTime": "2026-12-09T19:00:00Z",
-      "homeTeam": "Rayo Vallecano de Madrid",
-      "awayTeam": "Athletic Club"
+      "startTime": "2026-12-11T20:00:00Z",
+      "homeTeam": "Elche CF",
+      "awayTeam": "Sevilla FC"
     },
     {
-      "id": 561998,
+      "id": 562006,
       "status": "SCHEDULED",
       "competition": "Championship",
-      "startTime": "2026-12-09T19:45:00Z",
-      "homeTeam": "Preston North End FC",
-      "awayTeam": "Portsmouth FC"
+      "startTime": "2026-12-11T20:00:00Z",
+      "homeTeam": "Bolton Wanderers FC",
+      "awayTeam": "Wrexham AFC"
     },
     {
-      "id": 562000,
-      "status": "SCHEDULED",
-      "competition": "Championship",
-      "startTime": "2026-12-09T19:45:00Z",
-      "homeTeam": "Derby County FC",
-      "awayTeam": "Bristol City FC"
-    },
-    {
-      "id": 561999,
-      "status": "SCHEDULED",
-      "competition": "Championship",
-      "startTime": "2026-12-09T19:45:00Z",
-      "homeTeam": "Lincoln City FC",
-      "awayTeam": "Stoke City FC"
-    },
-    {
-      "id": 575317,
+      "id": 567375,
       "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "LASK Linz",
-      "awayTeam": "Fenerbahçe SK"
-    },
-    {
-      "id": 575286,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "Borussia Dortmund",
-      "awayTeam": "FC Internazionale Milano"
-    },
-    {
-      "id": 575295,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "Liverpool FC",
-      "awayTeam": "FC Porto"
-    },
-    {
-      "id": 575280,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "Arsenal FC",
-      "awayTeam": "Real Madrid CF"
-    },
-    {
-      "id": 561997,
-      "status": "SCHEDULED",
-      "competition": "Championship",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "Southampton FC",
-      "awayTeam": "Burnley FC"
-    },
-    {
-      "id": 575322,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "VfB Stuttgart",
-      "awayTeam": "Lille OSC"
-    },
-    {
-      "id": 575290,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "PSV",
-      "awayTeam": "Club Atlético de Madrid"
-    },
-    {
-      "id": 575315,
-      "status": "TIMED",
-      "competition": "UEFA Champions League",
-      "startTime": "2026-12-09T20:00:00Z",
-      "homeTeam": "Racing Club de Lens",
-      "awayTeam": "FK Bodø/Glimt"
+      "competition": "Primeira Liga",
+      "startTime": "2026-12-11T20:15:00Z",
+      "homeTeam": "Académico de Viseu FC",
+      "awayTeam": "FC Arouca"
     }
   ]
 }
